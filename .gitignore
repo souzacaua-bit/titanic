@@ -1,0 +1,23 @@
+# Dados da competição (baixe do Kaggle, ver README)
+data/
+
+# Arquivo gerado pelo notebook
+submission.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credenciais
+kaggle.json
+.env
+
+# Sistema e editor
+.DS_Store
+Thumbs.db
+.vscode/
